@@ -1,0 +1,32 @@
+# Build outputs
+/target/
+/build/
+/.quarkus/
+/quarkus-app/
+/out/
+/.gradle/
+
+# IDE / project files
+/.idea/
+/.vscode/
+*.iml
+.project
+.classpath
+/.settings/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+quarkus.log
+
+# Local artifacts from testing
+built.json
+solution.json
+solved.json
+
+# Env
+.env
+"@
